@@ -27,9 +27,4 @@ int main( int argc, char *argv[] ) {
             std::cout << indent << " - " << entry.path().filename().string() << std::endl;
         }
     }
-    
-    
-
-    
-
 }
